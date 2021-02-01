@@ -19,7 +19,7 @@ export LD_LIBRARY_PATH=/usr/local/cuda-10.2/lib64\
 source ~/.bashrc
 ```
 ## 2.安装cudnn8：
-（1）下载地址：
+ (1)下载地址：
 https://developer.nvidia.com/rdp/cudnn-download
 
  (2) 配置cudnn：
