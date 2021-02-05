@@ -51,7 +51,7 @@ make -j4
 sudo make install
 ```
 
-# 安装openvino：
+# 安装openvino2021.2.185：
 ```
 解压openvino
 tar -xvzf l_openvino_toolkit_p_<version>.tgz
