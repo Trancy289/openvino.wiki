@@ -54,7 +54,7 @@ sudo make install
 # 安装openvino2021.2.185：
 ## 下载地址
 https://software.intel.com/content/www/us/en/develop/tools/openvino-toolkit/download.html#operatingsystem=Linux&#distributions=Web%20&%20Local%20(recommended)&#options=Local
-##安装
+##　安装
 ```
 解压openvino
 tar -xvzf l_openvino_toolkit_p_<version>.tgz
