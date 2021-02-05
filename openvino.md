@@ -52,7 +52,32 @@ sudo make install
 ```
 
 # 安装openvino：
-解压openvino压缩包后运行simple_install.sh一键安装脚本。
+```
+解压openvino
+tar -xvzf l_openvino_toolkit_p_<version>.tgz
+cd l_openvino_toolkit_p_<version>.tgz
+
+运行安装脚本
+sudo sed -i 's/decline/accept/g' silent.cfg
+sudo ./install.sh -s silent.cfg
+
+cd到openvino安装外部软件目录并安装（默认地址/opt/intel）
+cd /opt/intel/openvino_2021/install_dependencies
+sudo -E ./install_openvino_dependencies.sh
+
+设置环境变量
+source /opt/intel/openvino_2021/bin/setupvars.sh
+
+模型优化器配置
+cd /opt/intel/openvino_2021/deployment_tools/model_optimizer/install_prerequisites
+sudo ./install_prerequisites.sh
+
+（可选项）配置ＧＰＵ（intel）
+cd /opt/intel/openvino_2021/install__dependencies
+sudo -E su
+./install_NEO_OCL_driver.sh
+
+```
 # 安装TensorRT：
 ## 安装TensorRT SDK 7.1
 （1）下载路径：
